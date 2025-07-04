@@ -1,1 +1,1 @@
-Welcome to the misskey-ltn-mirror wiki!
+[注意事項](注意事項)をご確認ください。
